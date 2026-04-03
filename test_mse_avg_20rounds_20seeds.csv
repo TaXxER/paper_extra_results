@@ -1,5 +1,4 @@
-# Best test MSE over 20 rounds, averaged over 20 seeds. RF(100 trees, depth 5) initial
-predictor, 100 regression trees (depth 3) weak learners, learning rate 0.1, eta=1.             
+# Best test MSE over 20 rounds, averaged over 20 seeds.
 Dataset,Unit,Relaxed,Adaptive                                                                  
 California Housing,0.239,0.239,0.239                                                           
 Diabetes,3290,3290,3290                                                                        
